@@ -14,7 +14,10 @@ a{color:#1E5F7A}a:hover{color:#123E50}
 h1,h2,h3{font-family:'Fredoka',system-ui,sans-serif}
 *,*::before,*::after{box-sizing:border-box}
 img,video{max-width:100%}
+.nav-break{display:none}
 @media (max-width:700px){
+.nav-break{display:block;flex-basis:100%;height:0;margin-top:-8px}
+nav>div>a[href^="https"]{padding:12px 16px!important}
 nav{justify-content:center!important;text-align:center;padding:14px 16px!important;gap:12px!important}
 nav>div{justify-content:center!important;gap:8px 18px!important;font-size:15px!important}
 section,#book>div,#more>div{padding-left:20px!important;padding-right:20px!important}
@@ -64,11 +67,12 @@ else if(h.indexOf('amazon.com')>-1){fbq('trackCustom','AmazonClick',{link:h});}}
 <img src="images/luca-logo.png" alt="" aria-hidden="true" style="height: 48px; width: auto; display: block">
 <span style="font-family: 'Fredoka', sans-serif; font-weight: 700; font-size: 22px">Luca's Little World Books</span>
 </a>
-<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 22px; font-weight: 700; font-size: 16px">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 16px; font-weight: 700; font-size: 16px">
 <a href="#book" style="text-decoration: none">The Book</a>
 <a href="#luca" style="text-decoration: none">Meet Luca</a>
 <a href="#more" style="text-decoration: none">More Books</a>
 <a href="#visits" style="text-decoration: none">Schools &amp; Libraries</a>
+<span class="nav-break" aria-hidden="true"></span>
 <a href="https://lucasfreecoloringpack.subscribepage.io/" style="text-decoration: none; background: #22304A; color: #FFFBF2; padding: 12px 20px; border-radius: 999px; white-space: nowrap">Free coloring pages</a>
 <a href="https://www.amazon.com/dp/B0HTTBRLDD" style="text-decoration: none; background: #F2B441; color: #22304A; padding: 12px 20px; border-radius: 999px">Buy the book</a>
 </div>
